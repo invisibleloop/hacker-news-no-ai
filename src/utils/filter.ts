@@ -47,6 +47,7 @@ const AI_KEYWORDS = [
   "midjourney",
   "mistral",
   "mixtral",
+  "mythos",
   "ml",
   "model context protocol",
   "moltbook",
